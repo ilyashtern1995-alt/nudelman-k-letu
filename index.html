@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf8f3">
+  <meta name="description" content="Идея спецпроекта для Клиники Нудельмана. Лонгрид о пластике груди и ботулинотерапии, календарь до лета и пример Е1.">
+  <title>К лету успею? — спецпроект для Клиники Нудельмана</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/cormorant.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/cormorant-italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="calendar.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">
+        <span class="sun-mark" aria-hidden="true"></span>
+        <span class="wordmark-text">
+          <span>Предложение для</span>
+          <strong>Клиники Нудельмана</strong>
+        </span>
+      </a>
+
+      <nav class="navigation" aria-label="Разделы предложения">
+        <a href="#idea">Идея</a>
+        <a href="#calendar">Календарь</a>
+        <a href="#example">Пример Е1</a>
+      </nav>
+
+      <a class="button button-outline header-action" href="#contact" aria-label="Обсудить проект"><span>Обсудить<span class="header-action-detail"> проект</span></span></a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Индивидуальный спецпроект</p>
+        <h1 id="hero-title"><span>К лету</span> <em>успею?</em></h1>
+        <p class="hero-lead">Купальник можно выбрать за неделю до отпуска. А если давно думаешь об увеличении груди или ботоксе, со сроками стоит разобраться ещё зимой.</p>
+        <a class="button button-solid hero-action" href="#calendar">Посмотреть календарь</a>
+
+        <div class="hero-date">
+          <span>Выход проекта</span>
+          <strong>Январь–февраль 2027</strong>
+        </div>
+      </div>
+
+      <figure class="hero-image">
+        <img src="assets/facial-yoga.webp"
+             alt="Женщина касается пальцами лица на терракотовом фоне"
+             width="1367" height="2047" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="wrap idea" id="idea" aria-labelledby="idea-title">
+      <div>
+        <p class="eyebrow">Идея проекта</p>
+        <h2 id="idea-title">От планов на лето к разговору с врачом</h2>
+      </div>
+
+      <div class="idea-text">
+        <blockquote>«В июне отпуск. Когда пора записываться, чтобы к поездке успеть восстановиться?»</blockquote>
+        <p>С этого вопроса начнём лонгрид. Пластический хирург и косметолог Клиники Нудельмана расскажут, что происходит между первой консультацией и результатом. Их ответы соберём в календарь, по которому удобно листать материал.</p>
+      </div>
+    </section>
+
+    <section class="wrap calendar" id="calendar" aria-labelledby="calendar-title">
+      <div class="calendar-heading">
+        <div>
+          <p class="eyebrow">Механика спецпроекта</p>
+          <h2 id="calendar-title">Календарь до лета</h2>
+        </div>
+        <p>Выбери одно из двух направлений и посмотри, какие вопросы мы зададим врачам.</p>
+      </div>
+
+      <div class="calendar-demo" data-calendar>
+        <div class="calendar-controls" role="tablist" aria-label="Темы календаря">
+          <button type="button" class="calendar-tab" id="tab-surgery" role="tab" aria-selected="true" aria-controls="panel-surgery">Увеличение груди</button>
+          <button type="button" class="calendar-tab" id="tab-cosmetology" role="tab" aria-selected="false" aria-controls="panel-cosmetology" tabindex="-1">Ботулинотерапия</button>
+        </div>
+
+        <div id="panel-surgery" role="tabpanel" aria-labelledby="tab-surgery" tabindex="0">
+          <ol class="timeline">
+            <li>
+              <p class="stage-label">До операции</p>
+              <h3>Первая консультация</h3>
+              <p>Как обсудить с хирургом, какого результата хочется и сколько времени есть до отпуска?</p>
+            </li>
+            <li>
+              <p class="stage-label">После операции</p>
+              <h3>Восстановление</h3>
+              <p>Как постепенно сходит отёк и когда можно будет оценить результат?</p>
+            </li>
+            <li>
+              <p class="stage-label">Планы на лето</p>
+              <h3>Поездки и тренировки</h3>
+              <p>Когда можно вернуться к привычным занятиям и что учесть, если уже куплены билеты?</p>
+            </li>
+          </ol>
+        </div>
+
+        <div id="panel-cosmetology" role="tabpanel" aria-labelledby="tab-cosmetology" tabindex="0" hidden>
+          <ol class="timeline">
+            <li>
+              <p class="stage-label">До процедуры</p>
+              <h3>Первая консультация</h3>
+              <p>Что рассказать косметологу о своих ожиданиях и планах на лето?</p>
+            </li>
+            <li>
+              <p class="stage-label">После процедуры</p>
+              <h3>Как меняется эффект</h3>
+              <p>Когда он становится заметным и как долго обычно сохраняется?</p>
+            </li>
+            <li>
+              <p class="stage-label">К нужной дате</p>
+              <h3>Отпуск или событие</h3>
+              <p>Как выбрать дату процедуры, если впереди поездка, свадьба или фотосъёмка?</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="calendar-finish">
+          <span class="sun-mark" aria-hidden="true"></span>
+          <p>Сроки для календаря прокомментируют врачи клиники. В финале соберём памятку с вопросами для первой консультации.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap example" id="example" aria-labelledby="example-title">
+      <h2 id="example-title">Пример спецпроекта на Е1</h2>
+      <a class="example-card" href="https://www.e1.ru/text/longread/2025/11/29/76145004/" target="_blank" rel="noopener noreferrer">
+        <img class="example-preview" src="assets/e1-surgeons-preview.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async">
+        <span class="example-content">
+          <span class="example-name">«Тренингами такому не научишь»</span>
+          <span class="example-open">Открыть на Е1</span>
+        </span>
+      </a>
+    </section>
+
+    <section class="wrap proposal" id="contact" aria-labelledby="proposal-title">
+      <div class="proposal-copy">
+        <p class="eyebrow">Для клиники</p>
+        <h2 id="proposal-title">От знакомства с врачами к консультации</h2>
+        <p>Познакомим читательниц с пластическим хирургом и косметологом в момент, когда они ещё могут обсудить планы на лето. В финале лонгрида добавим кнопку записи на консультацию.</p>
+      </div>
+      <div class="contact-card">
+        <p class="contact-name">Алёна Елькина</p>
+        <a class="button button-cream" href="https://t.me/Alenka_559" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Предложение для Клиники Нудельмана</span>
+    <a href="#top">К началу страницы</a>
+  </footer>
+</body>
+</html>
